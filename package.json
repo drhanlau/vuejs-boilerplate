@@ -1,0 +1,26 @@
+{
+  "name": "nuxt-auth-boilerplate",
+  "version": "1.0.0",
+  "description": "NuxtJS boilerplate with Google OAuth and email/password authentication",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxtjs/supabase": "^1.4.0",
+    "@pinia/nuxt": "^0.5.1",
+    "nuxt": "^3.13.2",
+    "pinia": "^2.1.7",
+    "vue": "latest"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "^6.12.1",
+    "@types/node": "^20.14.9",
+    "typescript": "^5.5.3"
+  }
+}
